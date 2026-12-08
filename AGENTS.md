@@ -4,7 +4,7 @@ This file provides guidance to Codex (Codex.ai/code) when working with code in t
 
 ## Project Overview
 
-Vite-based web app for QR code scanning and generation. The app runs entirely in the browser and can be deployed as a static site to Cloudflare.
+Vite-based web app for QR code scanning and generation. The app runs entirely in the browser and is deployed as a static site to GitHub Pages.
 
 ## Commands
 
@@ -20,9 +20,6 @@ npm run preview
 
 # Type checking
 npm run compile
-
-# Deploy static assets to Cloudflare
-npm run deploy
 ```
 
 ## Architecture
@@ -35,9 +32,9 @@ This project follows standard Vite conventions:
   - `style.css` — Tailwind and app-specific styles
   - `components/` — QR generation and scanning logic
   - `utils/` — i18n, storage, and browser helpers
-- **`public/`** — Static assets copied as-is (icons, etc.)
+- **`public/`** — Static assets copied as-is (icons, `CNAME`, etc.)
 - **`assets/`** — Repository assets such as screenshots
-- **`wrangler.jsonc`** — Cloudflare static deployment config for `dist/`
+- **`.github/workflows/deploy.yml`** — GitHub Actions workflow deploying `dist/` to GitHub Pages
 
 ## Tech Stack
 
@@ -45,4 +42,4 @@ This project follows standard Vite conventions:
 - Vite
 - Vanilla TS (no JS framework currently)
 - CSS & UI, using tailwindcss and daisyui which is a UI library based on tailwindcss
-- Cloudflare Wrangler for static deployment
+- GitHub Actions & GitHub Pages for static deployment
