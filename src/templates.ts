@@ -54,7 +54,7 @@ export function renderOnboardingTemplate(locale: SupportedLocale) {
           </div>
 
           <label class="flex items-center gap-3 border-y border-base-300/80 py-3.5">
-            <span class="text-sm font-medium text-base-content/80">语言 / Language</span>
+            <span class="text-sm font-medium text-base-content/80">语言 / Language / 言語</span>
             <select
               id="onboarding-language-select"
               class="select select-sm select-bordered ml-auto w-40"

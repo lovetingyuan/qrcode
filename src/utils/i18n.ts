@@ -3,6 +3,7 @@ import type { SupportedLocale } from "@/utils/settings";
 const localeLabels: Record<SupportedLocale, string> = {
   "zh-CN": "简体中文",
   en: "English",
+  ja: "日本語",
 };
 
 const messages = {
@@ -137,6 +138,80 @@ const messages = {
     copyImageFailed: "Failed to copy the QR image. Please try again.",
     downloadImageFailed: "Failed to download the QR image. Please try again.",
     copyFailed: "Copy failed. Please try again.",
+  },
+  ja: {
+    appTitle: "QRコードツール",
+    githubLinkLabel: "GitHub リポジトリを開く",
+    switchToDarkTheme: "ダークテーマ（Dracula）に切り替え",
+    switchToDefaultTheme: "デフォルトテーマに切り替え",
+    languageLabel: "言語",
+    onboardingTitle: "ようこそ",
+    onboardingDescription:
+      "ブラウザ内でローカルにQRコードをスキャン・生成できます。デフォルトではバックエンドサービスに依存しません。",
+    confirmButton: "使い始める",
+    installApp: "アプリをインストール",
+    installBannerNative: "ホーム画面に追加すると、アプリのように独立して開けます。",
+    installBannerIos: "共有メニューからホーム画面に追加すると、アプリのように開けます。",
+    dismissInstallHint: "インストール案内を閉じる",
+    installDialogTitle: "ホーム画面に追加",
+    installDialogDescription:
+      "追加すると、ホーム画面から直接開き、独立したウィンドウで実行できます。",
+    installDialogStep1: "ブラウザの共有ボタンをタップします。",
+    installDialogStep2: "「ホーム画面に追加」を選択します。",
+    installDialogStep3: "名前を確認して「追加」をタップします。",
+    installDialogAction: "わかりました",
+    generateTab: "生成",
+    scanTab: "スキャン",
+    generatePlaceholder: "テキストまたはリンクを入力",
+    clearGenerateInput: "入力をクリア",
+    generateButton: "QRコードを生成",
+    generateFailed: "QRコードの生成に失敗しました。しばらくしてからもう一度お試しください。",
+    generateTooLarge:
+      "入力内容が長すぎるためQRコードを生成できません。テキストを短くしてもう一度お試しください。",
+    qrDialogTitle: "QRコードプレビュー",
+    enterFullscreen: "全画面表示",
+    exitFullscreen: "全画面を終了",
+    fullscreenFailed: "現在の環境では全画面プレビューに対応していません。",
+    closeDialog: "ダイアログを閉じる",
+    dismissStatus: "メッセージを閉じる",
+    dismissScanResult: "スキャン結果を閉じる",
+    qrMenuLabel: "QRコード操作メニュー",
+    copyImage: "画像をコピー",
+    downloadImage: "画像をダウンロード",
+    scanTip: "カメラを使ってQRコードをスキャンします。QRコードをカメラに近づけてください。",
+    scanStart: "カメラでスキャン",
+    scanStop: "スキャンを停止",
+    scanLocalImage: "ローカル画像をスキャン",
+    scanClipboardImage: "クリップボード画像をスキャン",
+    scanImageLoading: "画像内のQRコードを読み取り中...",
+    scanClipboardLoading: "クリップボードの画像を読み込み中...",
+    scanImageNotFound:
+      "画像からQRコードが見つかりませんでした。より鮮明な画像でもう一度お試しください。",
+    scanImageReadFailed:
+      "画像の読み込みに失敗しました。鮮明なQRコード画像であることを確認してください。",
+    scanClipboardUnsupported: "現在のブラウザはクリップボード画像の読み込みに対応していません。",
+    scanClipboardEmpty: "クリップボードに画像がありません。先にQRコード画像をコピーしてください。",
+    scanClipboardFailed: "クリップボード画像の読み込みに失敗しました。もう一度お試しください。",
+    cameraHint:
+      "初回使用時にブラウザからカメラの権限を求められる場合があります。許可してください。",
+    scannerLoading: "カメラ映像を読み込み中...",
+    copyText: "コピー",
+    copiedText: "コピーしました",
+    pasteGenerateInput: "クリップボードから貼り付け",
+    pasteGenerateUnsupported:
+      "現在のブラウザはクリップボードからのテキスト読み込みに対応していません。",
+    pasteGenerateEmpty: "クリップボードに貼り付け可能なテキストがありません。",
+    pasteGenerateFailed:
+      "クリップボードの読み込みに失敗しました。ブラウザの権限を確認してもう一度お試しください。",
+    openLink: "リンクを開く",
+    permissionDenied:
+      "カメラの権限が拒否されました。ブラウザの設定でカメラへのアクセスを許可してください。",
+    cameraStartFailed: "カメラの起動に失敗しました：{detail}",
+    qrExportFailed: "QRコード画像の書き出しに失敗しました。もう一度お試しください。",
+    copyImageUnsupported: "現在のブラウザはQRコード画像のコピーに対応していません。",
+    copyImageFailed: "QRコード画像のコピーに失敗しました。もう一度お試しください。",
+    downloadImageFailed: "QRコード画像のダウンロードに失敗しました。もう一度お試しください。",
+    copyFailed: "コピーに失敗しました。もう一度お試しください。",
   },
 } as const;
 

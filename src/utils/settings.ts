@@ -1,4 +1,4 @@
-export type SupportedLocale = "zh-CN" | "en";
+export type SupportedLocale = "zh-CN" | "en" | "ja";
 export type SupportedTheme = "emerald" | "dracula";
 
 export interface AppSettings {
@@ -43,7 +43,7 @@ function writeStoredSettings(settings: AppSettings) {
 }
 
 function isSupportedLocale(value: unknown): value is SupportedLocale {
-  return value === "zh-CN" || value === "en";
+  return value === "zh-CN" || value === "en" || value === "ja";
 }
 
 function isSupportedTheme(value: unknown): value is SupportedTheme {
@@ -59,7 +59,16 @@ export function normalizeLocale(value: unknown): SupportedLocale {
 }
 
 export function getInitialLocale(): SupportedLocale {
-  return navigator.language.toLowerCase().startsWith("zh") ? "zh-CN" : "en";
+  const language = navigator.language.toLowerCase();
+  if (language.startsWith("zh")) {
+    return "zh-CN";
+  }
+
+  if (language.startsWith("ja")) {
+    return "ja";
+  }
+
+  return "en";
 }
 
 export async function getAppSettings(): Promise<Partial<AppSettings>> {
