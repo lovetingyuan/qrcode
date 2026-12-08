@@ -15,6 +15,13 @@ export default defineConfig({
       injectRegister: false,
       registerType: "autoUpdate",
       includeAssets: ["favicon.ico", "favicon.svg", "logo.png"],
+      workbox: {
+        globPatterns: ["**/*.{js,css,html}"],
+        cleanupOutdatedCaches: true,
+        skipWaiting: true,
+        clientsClaim: true,
+        navigateFallback: "index.html",
+      },
       manifest: {
         id: "/",
         name: "QR Code Tool",
